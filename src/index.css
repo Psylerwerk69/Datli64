@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Space+Grotesk:wght@300;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --color-neon-purple: #a855f7;
+  --color-neon-glow: rgba(168, 85, 247, 0.4);
+}
+
+@layer base {
+  body {
+    @apply bg-[#050505] text-gray-100 selection:bg-neon-purple selection:text-white;
+  }
+
+  .glow-purple {
+    text-shadow: 0 0 10px var(--color-neon-glow);
+  }
+
+  .border-neon {
+    border-color: var(--color-neon-purple);
+    box-shadow: 0 0 10px var(--color-neon-glow);
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}

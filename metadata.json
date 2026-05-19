@@ -1,0 +1,6 @@
+{
+  "name": "Dalti64 Digital Portfolio",
+  "description": "A modern, responsive, and minimalist portfolio for a digital artist with neon purple accents, gallery, commissions, and interactive chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
