@@ -27,12 +27,12 @@ const NAVIGATION = [
 ];
 
 const GALLERY_IMAGES = [
-  { id: 1, url: 'https://media.discordapp.net/attachments/1372301440579535022/1505631310402682910/the_lovers.jpeg?ex=6a0ca56d&is=6a0b53ed&hm=81cf1bd07baa664e1bb0996bfefe1ee2108444bbbc6d73c8a5a9b9a3065fcb94&=&format=webp&width=441&height=588', title: 'The Lovers', category: 'Love' },
-  { id: 2, url: 'https://media.discordapp.net/attachments/1372301440579535022/1505631309379141723/link.jpeg?ex=6a0ca56d&is=6a0b53ed&hm=a0930c3909ee21f9ab92fcb3e7d670875ce233f4414d44a95fbe715f034809ef&=&format=webp&width=449&height=588', title: 'Link', category: 'Zelda' },
-  { id: 3, url: 'https://media.discordapp.net/attachments/1372301440579535022/1505631309773672488/seductora.jpeg?ex=6a0ca56d&is=6a0b53ed&hm=2857f829484d329c9bc8cdcd7d3648bc4cfb8f2f9c54b3bd732f14bcd72d09b7&=&format=webp&width=470&height=588', title: 'Betty Boop', category: 'Momi' },
-  { id: 4, url: 'https://media.discordapp.net/attachments/859986732823740436/1505943898332332213/BCO.0354a0a1-91e3-4372-b8ba-d7ac99630b0a.png?ex=6a0c770c&is=6a0b258c&hm=6ec6fd8b52b4da5aca6f7e56ec220af95db7dccc061f58f9d97629d85b86a024&=&format=webp&quality=lossless&width=444&height=666', title: 'Datli64', category: 'Eye Close-Up Art' },
-  { id: 5, url: 'https://media.discordapp.net/attachments/859986732823740436/1505944861302329528/190c59dc-0972-498c-9bcf-db6a6c66806c.png?ex=6a0c77f2&is=6a0b2672&hm=76883138b8d436c1c06abcb73705fd8579fa720a0bc2118c8357a4cbb61bb93d&=&format=webp&quality=lossless&width=533&height=666', title: 'Your wish is my command', category: 'Romantic fantasy' },
-  { id: 6, url: 'https://images-ext-1.discordapp.net/external/E5CI4BmBvV8hV7_5MFv495OP2KXkjN5sfLwP1YmghNM/https/lh3.googleusercontent.com/d/1QSKLVsZ7VvN7rModeGhAWLLm1gUZk_2E?format=webp&width=1074&height=588', title: 'Hiormi Higuruma', category: 'Fallen Angel' },
+  { id: 1, url: 'https://lh3.googleusercontent.com/d/1qWjyAz22RROpxAA9iaRpRJLsXsks7qR-', title: 'The Lovers', category: 'Love' },
+  { id: 2, url: 'https://lh3.googleusercontent.com/d/1eFT_FI5wOgQg2Wynyshg-G1I7IKb9znw', title: 'Link', category: 'Zelda' },
+  { id: 3, url: 'https://lh3.googleusercontent.com/d/1MLRh0SoTfrfz-5BVOZLkM2ShXW2RMxL9', title: 'Betty Boop', category: 'Momi' },
+  { id: 4, url: 'https://lh3.googleusercontent.com/d/1orvMRH4JGsnklWpQi317FcGGq9BsCXY7', title: 'Datli64', category: 'Eye Close-Up Art' },
+  { id: 5, url: 'https://lh3.googleusercontent.com/d/1YtmrB6IFnYeIxM2bK48CpbKPmyUDc_bH', title: 'Your wish is my command', category: 'Romantic fantasy' },
+  { id: 6, url: 'https://lh3.googleusercontent.com/d/1QSKLVsZ7VvN7rModeGhAWLLm1gUZk_2E', title: 'Hiormi Higuruma', category: 'Fallen Angel' },
 ];
 
 const COMMISSIONS = [
